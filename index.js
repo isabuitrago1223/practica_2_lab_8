@@ -14,4 +14,4 @@ module.exports = { calculateTip };
 
 // --- Ejemplos de uso (salida esperada en comentarios) ---
 console.log(calculateTip(100, 10));     // 10
-console.log(calculateTip(1524.33, 25)); // 381.0825
+console.log(calculateTip(1524.33, 25 )); // 381.0825
